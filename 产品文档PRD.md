@@ -2,12 +2,12 @@
 
 - **前端产品使用了游戏化设计原则为产品本身进行了核心价值的加值**
 - **该功能在前端产品文档** ：
-- [**进入游乐场**](https://yt-amian.github.io/APP_team/#g=1&p=1_1%E8%BF%9B%E5%85%A5%E6%B8%B8%E4%B9%90%E5%9C%BA)
-- [**页面互动-人物**](https://yt-amian.github.io/APP_team/#g=1&p=1_2%E9%A1%B5%E9%9D%A2%E4%BA%92%E5%8A%A8%E2%80%94%E2%80%94%E4%BA%BA%E7%89%A9)
-- [**页面互动-熊爷爷**](https://yt-amian.github.io/APP_team/#g=1&p=1_3%E9%A1%B5%E9%9D%A2%E4%BA%92%E5%8A%A8%E2%80%94%E2%80%94%E7%86%8A%E7%88%B7%E7%88%B7)
-- [**页面互动-涂鸦墙**](https://yt-amian.github.io/APP_team/#g=1&p=1_4%E9%A1%B5%E9%9D%A2%E4%BA%92%E5%8A%A8%E2%80%94%E2%80%94%E6%B6%82%E9%B8%A6%E5%A2%99)
-- [**页面互动-气球**](https://yt-amian.github.io/APP_team/#g=1&p=1_5%E9%A1%B5%E9%9D%A2%E4%BA%92%E5%8A%A8%E2%80%94%E2%80%94%E6%B0%94%E7%90%83)
-- [**页面互动-信箱**](https://yt-amian.github.io/APP_team/#g=1&p=1_5%E9%A1%B5%E9%9D%A2%E4%BA%92%E5%8A%A8%E2%80%94%E2%80%94%E6%B0%94%E7%90%83)
+    - [**进入游乐场**](https://yt-amian.github.io/APP_team/#g=1&p=1_1%E8%BF%9B%E5%85%A5%E6%B8%B8%E4%B9%90%E5%9C%BA)
+    - [**页面互动-人物**](https://yt-amian.github.io/APP_team/#g=1&p=1_2%E9%A1%B5%E9%9D%A2%E4%BA%92%E5%8A%A8%E2%80%94%E2%80%94%E4%BA%BA%E7%89%A9)
+    - [**页面互动-熊爷爷**](https://yt-amian.github.io/APP_team/#g=1&p=1_3%E9%A1%B5%E9%9D%A2%E4%BA%92%E5%8A%A8%E2%80%94%E2%80%94%E7%86%8A%E7%88%B7%E7%88%B7)
+    - [**页面互动-涂鸦墙**](https://yt-amian.github.io/APP_team/#g=1&p=1_4%E9%A1%B5%E9%9D%A2%E4%BA%92%E5%8A%A8%E2%80%94%E2%80%94%E6%B6%82%E9%B8%A6%E5%A2%99)
+    - [**页面互动-气球**](https://yt-amian.github.io/APP_team/#g=1&p=1_5%E9%A1%B5%E9%9D%A2%E4%BA%92%E5%8A%A8%E2%80%94%E2%80%94%E6%B0%94%E7%90%83)
+    - [**页面互动-信箱**](https://yt-amian.github.io/APP_team/#g=1&p=1_5%E9%A1%B5%E9%9D%A2%E4%BA%92%E5%8A%A8%E2%80%94%E2%80%94%E6%B0%94%E7%90%83)
 
 - **该功能的游戏化设计原则体现在**：
 
@@ -34,7 +34,7 @@
 
 
 ### PRD3：CMS产品信息设计
-1. [产品架构图](https://yt-amian.github.io/APP_CMS/#g=1&p=%E4%BA%A7%E5%93%81%E6%9E%B6%E6%9E%84)
+1.  [产品架构图](https://yt-amian.github.io/APP_CMS/#g=1&p=%E4%BA%A7%E5%93%81%E6%9E%B6%E6%9E%84)
 2. [角色权限图](https://yt-amian.github.io/APP_CMS/#g=1&p=%E6%9D%83%E9%99%90%E6%9E%B6%E6%9E%84)
 
 ### PRD4： 前端产品与CMS产品交互性
