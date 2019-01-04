@@ -32,19 +32,16 @@
 2. [角色权限图]()
 
 ### PRD4： 前端产品与CMS产品交互性
-- 前端产品与CMS产品具有2个
-1. 公告栏
-2. [意见反馈]()
-
+- 前端产品与CMS产品具有**2个**
 - 交互功能逻辑见：
 
-前端PRD:
+**前端PRD:**
 1. [公告栏](https://yt-amian.github.io/APP_team/#g=1&p=1_7%E5%85%AC%E5%91%8A%E6%A0%8F)
 2. [意见栏](https://yt-amian.github.io/APP_team/#g=1&p=5_1%E6%84%8F%E8%A7%81%E5%8F%8D%E9%A6%88)
 
-后端CMS：
-1. 公告栏
-2. 意见栏
+**后端CMS：**
+1. [公告栏]()
+2. [意见栏]()
 ### PRD5： 前端产品逻辑性
 [见前端产品PRD](https://yt-amian.github.io/APP_team/)
 
